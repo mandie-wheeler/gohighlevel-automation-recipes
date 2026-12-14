@@ -1,0 +1,11 @@
+{
+  "name": "gohighlevel-automation-recipes",
+  "version": "1.0.0",
+  "description": "Tested GoHighLevel workflows for small businesses, with the code that supports them.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Mandie Wheeler (https://optimaloperations.ie)",
+  "scripts": {
+    "test": "node --test"
+  }
+}
